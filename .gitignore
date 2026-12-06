@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+private/
+outputs/
+*.dng
+*.DNG
+*.jpg
+*.JPG
+*.jpeg
+*.png
+*.tif
+*.tiff
