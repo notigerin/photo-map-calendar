@@ -4,6 +4,14 @@
 
 在 Codex 中打开仓库，要求「用 photo-map-calendar 把这张照片做成 2027 年 12 月的月历，同时输出送印版」。也可以将 [.agents/skills/photo-map-calendar](.agents/skills/photo-map-calendar/SKILL.md) 所在的技能目录复制到其他项目的同一位置。
 
+## 成品预览
+
+| 6 月 · 三峰神社 | 9 月 · 东京涩谷 | 12 月 · 成都天府商务区 |
+| :---: | :---: | :---: |
+| [![六月月历，雾中石像](docs/previews/june.webp)](docs/previews/june.webp) | [![九月月历，涩谷街头的红色跑车](docs/previews/september.webp)](docs/previews/september.webp) | [![十二月月历，天空下的塔吊与蓝色路牌](docs/previews/december.webp)](docs/previews/december.webp) |
+
+点击单张可放大查看。留意右下角逐渐淡入纸色的地图，以及每个月从照片中选取的周末数字颜色。
+
 ## 手动渲染
 
 安装 Python 3.9 或更新版本，在仓库根目录运行以下命令。
@@ -21,4 +29,4 @@ Windows 默认使用 Times New Roman 和宋体。其他平台请设置环境变�
 
 裁切版为 900 × 1800 px，300 dpi 对应 76.2 × 152.4 mm。送印版为 972 × 1872 px，四边各镜像延展 36 px（约 3.05 mm）。按原尺寸交付，裁切线位于送印图向内 36 px 处。成品字号与星期排布见技能说明。
 
-仓库只分发技能、脚本和示例配置。个人照片、真实坐标配置及导出文件请放在 private/ 或 outputs/ 下。
+仓库附带缩小的成品预览。个人原片、真实坐标配置及送印文件请放在 private/ 或 outputs/ 下。
